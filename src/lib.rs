@@ -110,12 +110,12 @@
 //! ```
 //!
 //! [window]: https://learn.microsoft.com/en-us/windows/win32/learnwin32/creating-a-window
-//! [Event]: https://docs.rs/winctx/latest/winctx/enum.Event.html
+//! [Event]: crate::Event
 //! [clipboard]: https://github.com/udoprog/winctx/blob/main/examples/clipboard.rs
 //! [copy-data]: https://github.com/udoprog/winctx/blob/main/examples/copy_data.rs
 //! [registry]: https://github.com/udoprog/winctx/blob/main/examples/registry.rs
 //! [showcase]: https://github.com/udoprog/winctx/blob/main/examples/showcase.rs
-//! [started automatically]: https://docs.rs/winctx/latest/winctx/struct.AutoStart.html
+//! [started automatically]: crate::AutoStart
 
 #![allow(clippy::module_inception)]
 #![deny(missing_docs)]
