@@ -1,6 +1,6 @@
 [package]
 name = "winctx"
-version = "0.0.20"
+version = "0.0.21"
 authors = ["John-John Tedro <udoprog@tedro.se>"]
 edition = "2021"
 rust-version = "1.91"
@@ -9,7 +9,6 @@ A minimal window context for Rust on Windows.
 """
 documentation = "https://docs.rs/winctx"
 readme = "README.md"
-homepage = "https://github.com/udoprog/winctx"
 repository = "https://github.com/udoprog/winctx"
 license = "MIT OR Apache-2.0"
 keywords = ["async", "windows"]
