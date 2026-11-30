@@ -110,7 +110,7 @@ loop {
 ```
 
 [window]: https://learn.microsoft.com/en-us/windows/win32/learnwin32/creating-a-window
-[Event]: https://docs.rs/winctx/latest/winctx/event/enum.Event.html
+[Event]: https://docs.rs/winctx/latest/winctx/enum.Event.html
 [clipboard]: https://github.com/udoprog/winctx/blob/main/examples/clipboard.rs
 [copy-data]: https://github.com/udoprog/winctx/blob/main/examples/copy_data.rs
 [registry]: https://github.com/udoprog/winctx/blob/main/examples/registry.rs
